@@ -1,0 +1,22 @@
+/node_modules/
+/dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local TypeScript build output
+/vite.config.js
+/vite.config.d.ts
+/scripts/validate-content.js
+/scripts/validate-content.d.ts
+/src/data/curriculum.js
+/src/data/curriculum.d.ts
+/src/data/questions.js
+/src/data/questions.d.ts
+/src/types/content.js
+/src/types/content.d.ts
+
+# Local visual QA notes
+/design-qa.md
